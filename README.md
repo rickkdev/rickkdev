@@ -11,6 +11,8 @@ intelligence, not just your keys.
 - 🛠️ Making Ethereum more useful, welcoming, and legible for builders.
 - 🧠 Building with local-first AI, agents, and open machine intelligence.
 - 🌐 Exploring crypto-native coordination, commerce, and developer tools.
+- ⚙️ Creating tools for ai-native coding workflows
+- ✨ Especially playing around with Hermes agent setups
 
 ## 🚧 Projects
 
