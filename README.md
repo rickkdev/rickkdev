@@ -21,7 +21,7 @@ intelligence, not just your keys.
 - ⚙️ [Ralph](https://github.com/rickkdev/ralph) - tools for agentic workflows.
 - 👁️ [Worldwatcher](https://github.com/rickkdev/worldwatcher) - OSINT and observation tools for watching and reasoning over world events.
 - 📡 [OpenQ](https://github.com/OpenQDev) - open source data scraper and observation layer.
-- 🖱️ [Clicky](https://github.com/rickkdev/clicky) - Clicky fork ported to Windows.
+- 🖱️ [Clicky](https://github.com/rickkdev/clicky) - Clicky fork ported to Windows. Hermes Agent integration for controlling the entire machine with vision context.
 
 ## 🧩 Further
 
