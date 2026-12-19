@@ -1,18 +1,28 @@
-# rick
+# Riccardo Lamanna
 
-I build with ML and AI in Berlin: local-first and privacy-preserving AI, agentic systems,
-and efficient LLM inference. On the side, I research world models.
+**Fractional Head of AI & Forward Deployed Engineer** in Berlin. I build applied AI:
+local-first and privacy-preserving AI, agentic systems and efficient LLM inference.
+On the side, I research world models.
 
-Currently at the [Ethereum Foundation](https://ethereum.foundation/), working where AI meets
+Currently also at the [Ethereum Foundation](https://ethereum.foundation/), working where AI meets
 open, decentralized infrastructure.
 
 ## Consulting
 
-I help companies in Germany put AI to work in their engineering and business systems:
+I help companies in Germany's Mittelstand take AI from process to production in 4 to 6 weeks,
+working directly with business teams, IT and compliance.
 
-- **AI coding agents:** rolling out agent-driven development workflows for engineering teams.
+- **AI coding agents:** setting up repositories for coding agents, pair-coding with teams and making results verifiable with Playwright.
 - **Legacy modernization:** using agents to refactor, document and migrate legacy codebases.
-- **Enterprise integrations:** connecting AI agents to CRM and ERP platforms such as SAP and Salesforce.
+- **Enterprise integrations:** connecting AI to CRM and ERP platforms such as SAP and Salesforce.
+- **Sovereign AI:** running capable models on your own servers or EU hosting, without sending data to US AI providers.
+
+Results from client work: 30 to 40% faster resolution of customer issues, and projects finished
+2 to 3 months earlier with AI-assisted development. Read the
+[Junikom case study](https://www.riccardolamanna.de/blog/case-study-junikom).
+
+I also speak at AI conferences (Agentic Summit Tokyo, AI Agents Summit Berlin) and host
+meetups for Berlin's largest AI community. More at [riccardolamanna.de](https://www.riccardolamanna.de/en).
 
 ## Focus
 
@@ -52,5 +62,6 @@ Python · PyTorch · TypeScript · React Native · FHE (Belfort eML) · Claude C
 
 ## Elsewhere
 
-- Website: [rick.build](https://rick.build)
+- Website: [riccardolamanna.de](https://www.riccardolamanna.de/en)
+- Book a call: [Calendly](https://calendly.com/mail-rick/30min)
 - X: [@rickkdev](https://x.com/rickkdev)
