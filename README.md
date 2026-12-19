@@ -1,34 +1,67 @@
-# rick
+# Riccardo Lamanna
 
-📍 Based in Berlin. Working on making Ethereum home for builders at the
-[Ethereum Foundation](https://ethereum.foundation/).
+**Fractional Head of AI & Forward Deployed Engineer** in Berlin. I build applied AI:
+local-first and privacy-preserving AI, agentic systems and efficient LLM inference.
+On the side, I research world models.
 
-🤖 I work at the edge of local and decentralized AI x crypto: own your machine
-intelligence, not just your keys.
+Currently also at the [Ethereum Foundation](https://ethereum.foundation/), working where AI meets
+open, decentralized infrastructure.
 
-## 🔭 What I am focused on
+## Consulting
 
-- 🛠️ Making Ethereum more useful, welcoming, and legible for builders.
-- 🧠 Building with local-first AI, agents, and open machine intelligence.
-- 🌐 Exploring crypto-native coordination, commerce, and developer tools.
-- ⚙️ Creating tools for ai-native coding workflows
-- ✨ Especially playing around with Hermes agent setups
+I help companies in Germany's Mittelstand take AI from process to production in 4 to 6 weeks,
+working directly with business teams, IT and compliance.
 
-## 🚧 Projects
+- **AI coding agents:** setting up repositories for coding agents, pair-coding with teams and making results verifiable with Playwright.
+- **Legacy modernization:** using agents to refactor, document and migrate legacy codebases.
+- **Enterprise integrations:** connecting AI to CRM and ERP platforms such as SAP and Salesforce.
+- **Sovereign AI:** running capable models on your own servers or EU hosting, without sending data to US AI providers.
 
-- 🗺️ [Agentic Commerce Map](https://github.com/rickkdev/agenticcommercemap) - mapping the emerging agentic commerce stack.
-- 🧬 [Geist AI](https://github.com/geistlabs/geistai) - React Native experiments for private, local AI.
-- ⚙️ [Ralph](https://github.com/rickkdev/ralph) - tools for agentic workflows.
-- 👁️ [Worldwatcher](https://github.com/rickkdev/worldwatcher) - OSINT and observation tools for watching and reasoning over world events.
-- 📡 [OpenQ](https://github.com/OpenQDev) - open source data scraper and observation layer.
-- 🖱️ [Clicky](https://github.com/rickkdev/clicky) - Clicky fork ported to Windows. Added an Hermes Agent integration for controlling the entire machine with vision context.
+Results from client work: 30 to 40% faster resolution of customer issues, and projects finished
+2 to 3 months earlier with AI-assisted development. Read the
+[Junikom case study](https://www.riccardolamanna.de/blog/case-study-junikom).
 
-## 🧩 Further
+I also speak at AI conferences (Agentic Summit Tokyo, AI Agents Summit Berlin) and host
+meetups for Berlin's largest AI community. More at [riccardolamanna.de](https://www.riccardolamanna.de/en).
 
-- ✨ [sprite-vfx](https://github.com/rickkdev/sprite-vfx)
-- 📚 [awesome-ethereum-ai-skills](https://github.com/rickkdev/awesome-ethereum-ai-skills)
+## Focus
 
-## 🔗 Elsewhere
+- **Local AI:** models and apps that run on your own device.
+- **Private AI:** ML on data the server never sees, including encrypted inference (FHE).
+- **Agentic systems:** autonomous coding agents, tool use and multi-step workflows.
+- **Efficient inference:** lower cost and latency per task through context engineering and smaller models.
+- **Research:** world models, JEPA and planning.
 
-- X / Twitter: [@rickkdev](https://x.com/rickkdev)
-- GitHub: [@rickkdev](https://github.com/rickkdev)
+## Selected work
+
+**Private AI**
+
+- [belfort-blindfold](https://github.com/rickkdev/belfort-blindfold): spam and phishing scoring API on fully homomorphic encryption. Clients send encrypted embeddings, so the server never sees message text. Ships Python and TypeScript SDKs and a retraining pipeline with poisoning defenses.
+- [belfort-eml-checker](https://github.com/rickkdev/belfort-eml-checker): CLI and Python API that checks, layer by layer, whether a PyTorch model compiles to encrypted inference, and suggests fixes.
+- [geist](https://github.com/rickkdev/geist): privacy-first LLM platform with on-device inference in React Native (llama.rn) and an end-to-end encrypted (HPKE) llama.cpp backend.
+- [everything-proxy](https://github.com/rickkdev/everything-proxy): local gateway between Gmail and AI assistants. It extracts task facts on-device, aliases people, and exposes only human-approved facts over MCP.
+
+**AI in production**
+
+- [handyman-phone-agent](https://github.com/rickkdev/handyman-phone-agent): German AI phone reception for small businesses, live at [buerohelfer.ai](https://www.buerohelfer.ai), with operator and owner dashboards and end-to-end UI verification.
+
+**Agent tooling**
+
+- [ethereum-mcp](https://github.com/rickkdev/ethereum-mcp): knowledge MCP server that gives agents curated, dated Ethereum documentation over stdio or HTTP.
+- [awesome-ethereum-ai-skills](https://github.com/rickkdev/awesome-ethereum-ai-skills): curated skills that teach AI agents to build on Ethereum.
+
+**Research on the side**
+
+- [wm-plan-bench](https://github.com/rickkdev/wm-plan-bench): benchmark for world-model planning, comparing exact, biased and learned JEPA models across CEM, MPPI and gradient planners.
+- [jepa-from-scratch](https://github.com/rickkdev/jepa-from-scratch): JEPA in 10 PyTorch notebooks, from collapse prevention to latent-space planning.
+- [microgpt-lab](https://github.com/rickkdev/microgpt-lab): interactive explainer for Karpathy's MicroGPT that trains a real model in the browser.
+
+## Stack
+
+Python · PyTorch · TypeScript · React Native · FHE (Belfort eML) · Claude Code / Codex
+
+## Elsewhere
+
+- Website: [riccardolamanna.de](https://www.riccardolamanna.de/en)
+- Book a call: [Calendly](https://calendly.com/mail-rick/30min)
+- X: [@rickkdev](https://x.com/rickkdev)
