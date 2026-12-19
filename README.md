@@ -36,6 +36,7 @@ meetups for Berlin's largest AI community. More at [riccardolamanna.de](https://
 
 **Private AI**
 
+- [private-ai-mobile](https://github.com/rickkdev/private-ai-mobile): private AI mobile app that transcribes audio on-device.
 - [belfort-blindfold](https://github.com/rickkdev/belfort-blindfold): spam and phishing scoring API on fully homomorphic encryption. Clients send encrypted embeddings, so the server never sees message text. Ships Python and TypeScript SDKs and a retraining pipeline with poisoning defenses.
 - [belfort-eml-checker](https://github.com/rickkdev/belfort-eml-checker): CLI and Python API that checks, layer by layer, whether a PyTorch model compiles to encrypted inference, and suggests fixes.
 - [geist](https://github.com/rickkdev/geist): privacy-first LLM platform with on-device inference in React Native (llama.rn) and an end-to-end encrypted (HPKE) llama.cpp backend.
@@ -43,10 +44,13 @@ meetups for Berlin's largest AI community. More at [riccardolamanna.de](https://
 
 **AI in production**
 
+- [sap-odata-mcp](https://github.com/rickkdev/sap-odata-mcp): MCP server for SAP S/4HANA OData reads and approval-gated sales order writes, with a local mock sandbox.
 - [handyman-phone-agent](https://github.com/rickkdev/handyman-phone-agent): German AI phone reception for small businesses, live at [buerohelfer.ai](https://www.buerohelfer.ai), with operator and owner dashboards and end-to-end UI verification.
 
 **Agent tooling**
 
+- [legacy-migrator](https://github.com/rickkdev/legacy-migrator): maps undocumented Python codebases, records their current behavior as tests, and verifies coding-agent migrations one module at a time.
+- [token-budget-bench](https://github.com/rickkdev/token-budget-bench): reproducible benchmarks for context pruning, prompt compression and model routing, comparing token use, latency, estimated cost and task pass rate.
 - [ethereum-mcp](https://github.com/rickkdev/ethereum-mcp): knowledge MCP server that gives agents curated, dated Ethereum documentation over stdio or HTTP.
 - [awesome-ethereum-ai-skills](https://github.com/rickkdev/awesome-ethereum-ai-skills): curated skills that teach AI agents to build on Ethereum.
 
@@ -54,6 +58,7 @@ meetups for Berlin's largest AI community. More at [riccardolamanna.de](https://
 
 - [wm-plan-bench](https://github.com/rickkdev/wm-plan-bench): benchmark for world-model planning, comparing exact, biased and learned JEPA models across CEM, MPPI and gradient planners.
 - [jepa-from-scratch](https://github.com/rickkdev/jepa-from-scratch): JEPA in 10 PyTorch notebooks, from collapse prevention to latent-space planning.
+- [neural-odes-from-scratch](https://github.com/rickkdev/neural-odes-from-scratch): PyTorch notebooks that build neural ODEs from scratch, covering hand-written solvers, the adjoint method, and latent and action-conditioned ODEs.
 - [microgpt-lab](https://github.com/rickkdev/microgpt-lab): interactive explainer for Karpathy's MicroGPT that trains a real model in the browser.
 
 ## Stack
