@@ -1,6 +1,6 @@
 # rick
 
-ML research engineer in Berlin. I build world models, privacy-preserving ML, and local-first AI,
+Berlin. I research and build world models, privacy-preserving ML, and local-first AI,
 and I write from-scratch notebooks so other people can learn the same things.
 
 Currently at the [Ethereum Foundation](https://ethereum.foundation/), working where AI meets
