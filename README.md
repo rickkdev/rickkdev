@@ -1,7 +1,7 @@
 # rick
 
-I build with ML and AI in Berlin. My focus is local AI, private AI, agent setups and
-token-efficient workflows. On the side, I research world models.
+I build with ML and AI in Berlin: local-first and privacy-preserving AI, agentic systems,
+and efficient LLM inference. On the side, I research world models.
 
 Currently at the [Ethereum Foundation](https://ethereum.foundation/), working where AI meets
 open, decentralized infrastructure.
@@ -10,8 +10,8 @@ open, decentralized infrastructure.
 
 - **Local AI:** models and apps that run on your own device.
 - **Private AI:** ML on data the server never sees, including encrypted inference (FHE).
-- **Agent setups:** coding agents, skills, configs and automation loops.
-- **Token efficiency:** getting more out of agents for less context and compute.
+- **Agentic systems:** autonomous coding agents, tool use and multi-step workflows.
+- **Efficient inference:** lower cost and latency per task through context engineering and smaller models.
 - **Research:** world models, JEPA and planning.
 
 ## Private and local AI
@@ -23,7 +23,7 @@ open, decentralized infrastructure.
 - [geistai](https://github.com/geistlabs/geistai): React Native experiments for private, local AI.
 - [aiOS](https://github.com/rickkdev/aiOS): an AI-native mobile OS for the agent era.
 
-## Agents and tooling
+## Agentic systems
 
 - [agent-configs](https://github.com/rickkdev/agent-configs): portable coding-agent configuration for personal and project use.
 - [ralph](https://github.com/rickkdev/ralph): tooling for agentic coding loops.
