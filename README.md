@@ -36,7 +36,6 @@ meetups for Berlin's largest AI community. More at [riccardolamanna.de](https://
 
 **Private AI**
 
-- [private-ai-mobile](https://github.com/rickkdev/private-ai-mobile): private AI mobile app that transcribes audio on-device.
 - [belfort-blindfold](https://github.com/rickkdev/belfort-blindfold): spam and phishing scoring API on fully homomorphic encryption. Clients send encrypted embeddings, so the server never sees message text. Ships Python and TypeScript SDKs and a retraining pipeline with poisoning defenses.
 - [belfort-eml-checker](https://github.com/rickkdev/belfort-eml-checker): CLI and Python API that checks, layer by layer, whether a PyTorch model compiles to encrypted inference, and suggests fixes.
 - [geist](https://github.com/rickkdev/geist): privacy-first LLM platform with on-device inference in React Native (llama.rn) and an end-to-end encrypted (HPKE) llama.cpp backend.
