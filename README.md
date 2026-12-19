@@ -6,6 +6,14 @@ and efficient LLM inference. On the side, I research world models.
 Currently at the [Ethereum Foundation](https://ethereum.foundation/), working where AI meets
 open, decentralized infrastructure.
 
+## Consulting
+
+I help companies in Germany put AI to work in their engineering and business systems:
+
+- **AI coding agents:** rolling out agent-driven development workflows for engineering teams.
+- **Legacy modernization:** using agents to refactor, document and migrate legacy codebases.
+- **Enterprise integrations:** connecting AI agents to CRM and ERP platforms such as SAP and Salesforce.
+
 ## Focus
 
 - **Local AI:** models and apps that run on your own device.
