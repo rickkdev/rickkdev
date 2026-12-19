@@ -32,29 +32,29 @@ meetups for Berlin's largest AI community. More at [riccardolamanna.de](https://
 - **Efficient inference:** lower cost and latency per task through context engineering and smaller models.
 - **Research:** world models, JEPA and planning.
 
-## Private and local AI
+## Selected work
 
-- [belfort-blindfold](https://github.com/rickkdev/belfort-blindfold): encrypted spam and phishing scoring API. The server scores ciphertext and never sees message text.
-- [belfort-eml-checker](https://github.com/rickkdev/belfort-eml-checker): checks whether a PyTorch model compiles to encrypted inference, with fixes when it doesn't.
-- [everything-proxy](https://github.com/rickkdev/everything-proxy): local privacy gateway between Gmail and AI assistants.
-- [private-ai-mobile](https://github.com/rickkdev/private-ai-mobile): mobile app with on-device audio transcription.
-- [geistai](https://github.com/geistlabs/geistai): React Native experiments for private, local AI.
-- [aiOS](https://github.com/rickkdev/aiOS): an AI-native mobile OS for the agent era.
+**Private AI**
 
-## Agentic systems
+- [belfort-blindfold](https://github.com/rickkdev/belfort-blindfold): spam and phishing scoring API on fully homomorphic encryption. Clients send encrypted embeddings, so the server never sees message text. Ships Python and TypeScript SDKs and a retraining pipeline with poisoning defenses.
+- [belfort-eml-checker](https://github.com/rickkdev/belfort-eml-checker): CLI and Python API that checks, layer by layer, whether a PyTorch model compiles to encrypted inference, and suggests fixes.
+- [geist](https://github.com/rickkdev/geist): privacy-first LLM platform with on-device inference in React Native (llama.rn) and an end-to-end encrypted (HPKE) llama.cpp backend.
+- [everything-proxy](https://github.com/rickkdev/everything-proxy): local gateway between Gmail and AI assistants. It extracts task facts on-device, aliases people, and exposes only human-approved facts over MCP.
 
-- [agent-configs](https://github.com/rickkdev/agent-configs): portable coding-agent configuration for personal and project use.
-- [ralph](https://github.com/rickkdev/ralph): tooling for agentic coding loops.
-- [instagram-transcriber](https://github.com/rickkdev/instagram-transcriber): local Reel transcription as a Codex and Claude Code plugin.
-- [awesome-ethereum-ai-skills](https://github.com/rickkdev/awesome-ethereum-ai-skills): skills that teach AI agents to build on Ethereum.
-- [agenticcommercemap](https://github.com/rickkdev/agenticcommercemap): a map of the emerging agentic commerce stack.
+**AI in production**
 
-## Research on the side
+- [handyman-phone-agent](https://github.com/rickkdev/handyman-phone-agent): German AI phone reception for small businesses, live at [buerohelfer.ai](https://www.buerohelfer.ai), with operator and owner dashboards and end-to-end UI verification.
 
-- [wm-plan-bench](https://github.com/rickkdev/wm-plan-bench): benchmark for world-model planning loops.
-- [jepa-from-scratch](https://github.com/rickkdev/jepa-from-scratch): JEPA in 10 PyTorch notebooks.
-- [neural-odes-from-scratch](https://github.com/rickkdev/neural-odes-from-scratch): Neural ODEs from scratch in PyTorch.
-- [microgpt-lab](https://github.com/rickkdev/microgpt-lab): interactive MicroGPT explainer that trains in your browser.
+**Agent tooling**
+
+- [ethereum-mcp](https://github.com/rickkdev/ethereum-mcp): knowledge MCP server that gives agents curated, dated Ethereum documentation over stdio or HTTP.
+- [awesome-ethereum-ai-skills](https://github.com/rickkdev/awesome-ethereum-ai-skills): curated skills that teach AI agents to build on Ethereum.
+
+**Research on the side**
+
+- [wm-plan-bench](https://github.com/rickkdev/wm-plan-bench): benchmark for world-model planning, comparing exact, biased and learned JEPA models across CEM, MPPI and gradient planners.
+- [jepa-from-scratch](https://github.com/rickkdev/jepa-from-scratch): JEPA in 10 PyTorch notebooks, from collapse prevention to latent-space planning.
+- [microgpt-lab](https://github.com/rickkdev/microgpt-lab): interactive explainer for Karpathy's MicroGPT that trains a real model in the browser.
 
 ## Stack
 
