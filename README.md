@@ -34,6 +34,15 @@ meetups for Berlin's largest AI community. More at [riccardolamanna.de](https://
 
 ## Selected work
 
+**Hugging Face**
+
+I recently started publishing models, evaluations and interactive demos on [Hugging Face](https://huggingface.co/rickkdev).
+
+- [german-mittelstand-erp-eval](https://huggingface.co/datasets/rickkdev/german-mittelstand-erp-eval) ([leaderboard Space](https://huggingface.co/spaces/rickkdev/german-mittelstand-erp-eval)): benchmarks small open-weight models on German invoice parsing, ERP/CRM ticket triage and GDPR-safe drafting.
+- [sap-odata-tooluse-7b](https://huggingface.co/rickkdev/sap-odata-tooluse-7b) ([GitHub repo](https://github.com/rickkdev/sap-odata-tooluse-7b)): model that plans SAP S/4HANA reads and proposes supported sales order writes for human approval. The repo contains the training, evaluation and GGUF export pipeline.
+- [eu-pii-redactor-de](https://huggingface.co/rickkdev/eu-pii-redactor-de) ([browser demo Space](https://huggingface.co/spaces/rickkdev/eu-pii-redactor-de)): detects personal information in German and English, with an interactive demo that runs locally in the browser.
+- [wm-plan-demo](https://huggingface.co/spaces/rickkdev/wm-plan-demo): interactive world-model planning lab that compares imagined and executed trajectories and lets you test planners against custom obstacles.
+
 **Private AI**
 
 - [belfort-blindfold](https://github.com/rickkdev/belfort-blindfold): spam and phishing scoring API on fully homomorphic encryption. Clients send encrypted embeddings, so the server never sees message text. Ships Python and TypeScript SDKs and a retraining pipeline with poisoning defenses.
@@ -53,6 +62,16 @@ meetups for Berlin's largest AI community. More at [riccardolamanna.de](https://
 - [ethereum-mcp](https://github.com/rickkdev/ethereum-mcp): knowledge MCP server that gives agents curated, dated Ethereum documentation over stdio or HTTP.
 - [awesome-ethereum-ai-skills](https://github.com/rickkdev/awesome-ethereum-ai-skills): curated skills that teach AI agents to build on Ethereum.
 
+**Ethereum ecosystem**
+
+- [efds-outcomes](https://github.com/rickkdev/efds-outcomes): archive of Ethereum Forward Defense Summit discussions, presentation recordings and outcomes.
+- [solidity-studio](https://github.com/rickkdev/solidity-studio): visual Solidity editor that converts contracts into editable node graphs and compiles changes in the browser.
+- [ethereum-oss-eco-dashboard](https://github.com/rickkdev/ethereum-oss-eco-dashboard): catalog of Ethereum developer tools with repository activity metrics that show how recently projects using each tool have been active.
+
+**Open source intelligence (OSINT)**
+
+- [OpenQDev](https://github.com/OpenQDev): GitHub scraper and developer fingerprinting tools.
+
 **Research on the side**
 
 - [wmcp](https://github.com/rickkdev/wmcp): open protocol that lets planners query world models without depending on their architecture, with a Python reference implementation.
@@ -70,6 +89,5 @@ Python · PyTorch · TypeScript · React Native · FHE (Belfort eML) · Claude C
 ## Elsewhere
 
 - Website: [riccardolamanna.de](https://www.riccardolamanna.de/en)
-- [Hugging Face](https://huggingface.co/rickkdev): I recently started publishing models, evaluations and interactive demos there, including a German ERP benchmark ([dataset](https://huggingface.co/datasets/rickkdev/german-mittelstand-erp-eval) and [leaderboard](https://huggingface.co/spaces/rickkdev/german-mittelstand-erp-eval)), a [SAP OData tool-calling model](https://huggingface.co/rickkdev/sap-odata-tooluse-7b), a German/English PII redactor ([model](https://huggingface.co/rickkdev/eu-pii-redactor-de) and [demo](https://huggingface.co/spaces/rickkdev/eu-pii-redactor-de)), and a [world-model planning lab](https://huggingface.co/spaces/rickkdev/wm-plan-demo).
 - Book a call: [Calendly](https://calendly.com/mail-rick/30min)
 - X: [@rickkdev](https://x.com/rickkdev)
