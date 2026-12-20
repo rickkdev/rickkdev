@@ -53,6 +53,10 @@ meetups for Berlin's largest AI community. More at [riccardolamanna.de](https://
 - [ethereum-mcp](https://github.com/rickkdev/ethereum-mcp): knowledge MCP server that gives agents curated, dated Ethereum documentation over stdio or HTTP.
 - [awesome-ethereum-ai-skills](https://github.com/rickkdev/awesome-ethereum-ai-skills): curated skills that teach AI agents to build on Ethereum.
 
+**Open source intelligence (OSINT)**
+
+- [OpenQDev](https://github.com/OpenQDev): GitHub scraper and developer fingerprinting tools.
+
 **Research on the side**
 
 - [wmcp](https://github.com/rickkdev/wmcp): open protocol that lets planners query world models without depending on their architecture, with a Python reference implementation.
