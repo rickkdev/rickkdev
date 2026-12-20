@@ -55,6 +55,9 @@ meetups for Berlin's largest AI community. More at [riccardolamanna.de](https://
 
 **Research on the side**
 
+- [wmcp](https://github.com/rickkdev/wmcp): open protocol that lets planners query world models without depending on their architecture, with a Python reference implementation.
+- [sciml-julia-from-scratch](https://github.com/rickkdev/sciml-julia-from-scratch): hands-on Julia project that recovers missing physics from noisy pendulum trajectories using a universal differential equation and SINDy.
+- [jepa-neural-ode-world-model](https://github.com/rickkdev/jepa-neural-ode-world-model): PyTorch notebook series in progress; the first notebook trains a JEPA video encoder and tests whether its embeddings capture pendulum angle and velocity.
 - [wm-plan-bench](https://github.com/rickkdev/wm-plan-bench): benchmark for world-model planning, comparing exact, biased and learned JEPA models across CEM, MPPI and gradient planners.
 - [jepa-from-scratch](https://github.com/rickkdev/jepa-from-scratch): JEPA in 10 PyTorch notebooks, from collapse prevention to latent-space planning.
 - [neural-odes-from-scratch](https://github.com/rickkdev/neural-odes-from-scratch): PyTorch notebooks that build neural ODEs from scratch, covering hand-written solvers, the adjoint method, and latent and action-conditioned ODEs.
@@ -67,5 +70,6 @@ Python · PyTorch · TypeScript · React Native · FHE (Belfort eML) · Claude C
 ## Elsewhere
 
 - Website: [riccardolamanna.de](https://www.riccardolamanna.de/en)
+- [Hugging Face](https://huggingface.co/rickkdev): I recently started publishing models, evaluations and interactive demos there, including a German ERP benchmark ([dataset](https://huggingface.co/datasets/rickkdev/german-mittelstand-erp-eval) and [leaderboard](https://huggingface.co/spaces/rickkdev/german-mittelstand-erp-eval)), a [SAP OData tool-calling model](https://huggingface.co/rickkdev/sap-odata-tooluse-7b), a German/English PII redactor ([model](https://huggingface.co/rickkdev/eu-pii-redactor-de) and [demo](https://huggingface.co/spaces/rickkdev/eu-pii-redactor-de)), and a [world-model planning lab](https://huggingface.co/spaces/rickkdev/wm-plan-demo).
 - Book a call: [Calendly](https://calendly.com/mail-rick/30min)
 - X: [@rickkdev](https://x.com/rickkdev)
