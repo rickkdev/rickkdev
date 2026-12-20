@@ -74,7 +74,7 @@ I recently started publishing models, evaluations and interactive demos on [Hugg
 
 **World models (research on the side)**
 
-How agents can plan with learned models of their environment: JEPA encoders, neural ODE dynamics and planners on top.
+How agents can plan with learned models of their environment: JEPA representations, planners and the interfaces between them.
 
 - [wm-plan-bench](https://github.com/rickkdev/wm-plan-bench): benchmark for world-model planning, comparing exact, biased and learned JEPA models across CEM, MPPI and gradient planners.
 - [wmcp](https://github.com/rickkdev/wmcp): open protocol that lets planners query world models without depending on their architecture, with a Python reference implementation.
