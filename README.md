@@ -68,9 +68,9 @@ I recently started publishing models, evaluations and interactive demos on [Hugg
 - [solidity-studio](https://github.com/rickkdev/solidity-studio): visual Solidity editor that converts contracts into editable node graphs and compiles changes in the browser.
 - [ethereum-oss-eco-dashboard](https://github.com/rickkdev/ethereum-oss-eco-dashboard): catalog of Ethereum developer tools with repository activity metrics that show how recently projects using each tool have been active.
 
-**Open source intelligence (OSINT)**
+**Open source intelligence tools**
 
-- [OpenQDev](https://github.com/OpenQDev): GitHub scraper and developer fingerprinting tools.
+- [OpenQDev](https://github.com/OpenQDev): GitHub scraper and developer fingerprinting tools for dev tooling companies to measure developer growth and engagement. 
 
 **Research on the side**
 
