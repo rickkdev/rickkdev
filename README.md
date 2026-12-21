@@ -7,6 +7,11 @@ On the side, I research world models.
 Currently also at the [Ethereum Foundation](https://ethereum.foundation/), working where AI meets
 open, decentralized infrastructure.
 
+For over five years, I’ve advised developer tooling companies on developer experience and growth,
+using data we produced at [OpenQ](https://github.com/OpenQDev) to guide strategy. More recently,
+I’ve been exploring how AI changes the way developers discover and use tools, and experimenting
+with different ways to adapt developer relations (DevRel) strategy in response.
+
 ## Consulting
 
 I help companies in Germany's Mittelstand take AI from process to production in 4 to 6 weeks,
